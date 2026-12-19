@@ -318,15 +318,6 @@
             "filterid": "110",
             "instrumentid": "196",
             "comments": "ZTF alert photometry"
-          },
-          "8": {
-            "obsdate": "2026-11-27 07:31:54",
-            "flux": 18.661,
-            "fluxerr": 0.147,
-            "flux_unitid": "1",
-            "filterid": "111",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
           }
         }
       },

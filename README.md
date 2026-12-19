@@ -8,10 +8,10 @@
 > **Disclosure & Verification Policy:** This repository publishes strictly black-box operational outputs, timestamped verification ledgers, and IAU TNS-formatted JSON payloads derived from public ZTF alert streams (no proprietary models, thresholds, or source code). Every sky coordinate, MJD, magnitude, and TNS cross-match is measured directly from public alert photometry.
 
 ## Live Feed Summary
-- **Last Updated (UTC):** `2026-12-19T06:06:43+00:00` (`MJD 61393.255`)
+- **Last Updated (UTC):** `2026-12-19T06:25:34+00:00` (`MJD 61393.268`)
 - **Actionable Unreported Candidates (`TNS = NONE`):** **`0`**
 - **Tracked Ledger Summary:** `spotted_before_tns=1` | `already_named_reference=15`
-- **Shadow TNS Audit Summary:** `confirm=14` | `watch_early=1` | `flag_noise=22`
+- **Shadow TNS Audit Summary:** `confirm=14` | `watch_early=1` | `flag_noise=23`
 
 ## Machine-Readable Feed Artifacts (`feeds/`)
 
