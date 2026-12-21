@@ -100,51 +100,123 @@
     },
     "2": {
       "ra": {
-        "value": 210.068912,
+        "value": 1.673797,
         "error": 0.5,
         "units": "arcsec"
       },
       "dec": {
-        "value": 10.600743,
+        "value": -7.55223,
         "error": 0.5,
         "units": "arcsec"
       },
       "reporting_groupid": "TBD_GROUP_ID",
       "discovery_data_sourceid": "48",
       "reporter": "Axiomorph Research (ASTRO-EST-1)",
-      "discovery_datetime": "2026-12-19 13:24:21",
+      "discovery_datetime": "2026-11-05 05:02:23",
       "at_type": "1",
-      "internal_name": "ZTF26acnwfkr",
+      "internal_name": "ZTF26acjltpq",
       "photometry": {
         "photometry_group": {
           "0": {
-            "obsdate": "2026-12-19 13:24:21",
-            "flux": 19.513,
-            "fluxerr": 0.132,
+            "obsdate": "2026-11-05 05:02:23",
+            "flux": 14.51,
+            "fluxerr": 0.026,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "1": {
+            "obsdate": "2026-11-05 05:05:07",
+            "flux": 14.471,
+            "fluxerr": 0.036,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "2": {
+            "obsdate": "2026-11-05 06:06:07",
+            "flux": 12.825,
+            "fluxerr": 0.023,
             "flux_unitid": "1",
             "filterid": "111",
             "instrumentid": "196",
             "comments": "ZTF alert photometry"
           },
-          "1": {
-            "obsdate": "2026-12-20 13:24:38",
-            "flux": 19.362,
-            "fluxerr": 0.128,
+          "3": {
+            "obsdate": "2026-11-05 06:06:46",
+            "flux": 12.796,
+            "fluxerr": 0.026,
             "flux_unitid": "1",
             "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "4": {
+            "obsdate": "2026-11-06 04:32:05",
+            "flux": 12.83,
+            "fluxerr": 0.018,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "5": {
+            "obsdate": "2026-11-06 05:33:01",
+            "flux": 14.486,
+            "fluxerr": 0.027,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "6": {
+            "obsdate": "2026-11-06 05:35:43",
+            "flux": 14.513,
+            "fluxerr": 0.028,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "7": {
+            "obsdate": "2026-11-06 06:47:36",
+            "flux": 12.808,
+            "fluxerr": 0.023,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "8": {
+            "obsdate": "2026-11-07 04:01:53",
+            "flux": 14.505,
+            "fluxerr": 0.028,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "9": {
+            "obsdate": "2026-11-07 04:02:34",
+            "flux": 14.518,
+            "fluxerr": 0.03,
+            "flux_unitid": "1",
+            "filterid": "110",
             "instrumentid": "196",
             "comments": "ZTF alert photometry"
           }
         }
       },
-      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research). [SHADOW SAMPLE ONLY \u2014 already published as AT 2026aoos]",
+      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research).",
       "_feed_meta": {
-        "submission_mode": "SHADOW_SAMPLE_ALREADY_NAMED",
-        "tns_status_at_export": "ALREADY_NAMED",
-        "existing_tns_name": "AT 2026aoos",
-        "first_seen_utc": "2026-12-20T21:22:10+00:00",
-        "alerce_url": "https://alerce.online/object/ZTF26acnwfkr",
-        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acnwfkr/"
+        "submission_mode": "ACTIONABLE_UNREPORTED",
+        "tns_status_at_export": "UNREPORTED",
+        "existing_tns_name": null,
+        "first_seen_utc": "2026-12-19T03:48:01+00:00",
+        "alerce_url": "https://alerce.online/object/ZTF26acjltpq",
+        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acjltpq/"
       }
     },
     "3": {
@@ -197,6 +269,176 @@
       }
     },
     "4": {
+      "ra": {
+        "value": 210.068912,
+        "error": 0.5,
+        "units": "arcsec"
+      },
+      "dec": {
+        "value": 10.600743,
+        "error": 0.5,
+        "units": "arcsec"
+      },
+      "reporting_groupid": "TBD_GROUP_ID",
+      "discovery_data_sourceid": "48",
+      "reporter": "Axiomorph Research (ASTRO-EST-1)",
+      "discovery_datetime": "2026-12-19 13:24:21",
+      "at_type": "1",
+      "internal_name": "ZTF26acnwfkr",
+      "photometry": {
+        "photometry_group": {
+          "0": {
+            "obsdate": "2026-12-19 13:24:21",
+            "flux": 19.513,
+            "fluxerr": 0.132,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "1": {
+            "obsdate": "2026-12-20 13:24:38",
+            "flux": 19.362,
+            "fluxerr": 0.128,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          }
+        }
+      },
+      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research). [SHADOW SAMPLE ONLY \u2014 already published as AT 2026aoos]",
+      "_feed_meta": {
+        "submission_mode": "SHADOW_SAMPLE_ALREADY_NAMED",
+        "tns_status_at_export": "ALREADY_NAMED",
+        "existing_tns_name": "AT 2026aoos",
+        "first_seen_utc": "2026-12-20T21:22:10+00:00",
+        "alerce_url": "https://alerce.online/object/ZTF26acnwfkr",
+        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acnwfkr/"
+      }
+    },
+    "5": {
+      "ra": {
+        "value": 359.619007,
+        "error": 0.5,
+        "units": "arcsec"
+      },
+      "dec": {
+        "value": 13.5166,
+        "error": 0.5,
+        "units": "arcsec"
+      },
+      "reporting_groupid": "TBD_GROUP_ID",
+      "discovery_data_sourceid": "48",
+      "reporter": "Axiomorph Research (ASTRO-EST-1)",
+      "discovery_datetime": "2026-09-29 07:10:03",
+      "at_type": "1",
+      "internal_name": "ZTF26abydudp",
+      "photometry": {
+        "photometry_group": {
+          "0": {
+            "obsdate": "2026-09-29 08:54:45",
+            "flux": 19.349,
+            "fluxerr": 0.288,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "1": {
+            "obsdate": "2026-09-30 06:40:09",
+            "flux": 19.438,
+            "fluxerr": 0.137,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "2": {
+            "obsdate": "2026-10-01 05:27:34",
+            "flux": 19.253,
+            "fluxerr": 0.142,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "3": {
+            "obsdate": "2026-10-01 06:45:13",
+            "flux": 19.445,
+            "fluxerr": 0.148,
+            "flux_unitid": "1",
+            "filterid": "112",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "4": {
+            "obsdate": "2026-10-01 07:46:10",
+            "flux": 19.341,
+            "fluxerr": 0.103,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "5": {
+            "obsdate": "2026-10-02 07:05:12",
+            "flux": 19.21,
+            "fluxerr": 0.079,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "6": {
+            "obsdate": "2026-10-02 07:56:20",
+            "flux": 19.066,
+            "fluxerr": 0.114,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "7": {
+            "obsdate": "2026-10-02 09:43:02",
+            "flux": 19.498,
+            "fluxerr": 0.155,
+            "flux_unitid": "1",
+            "filterid": "112",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "8": {
+            "obsdate": "2026-10-03 05:09:26",
+            "flux": 19.115,
+            "fluxerr": 0.084,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "9": {
+            "obsdate": "2026-10-03 06:29:31",
+            "flux": 19.511,
+            "fluxerr": 0.191,
+            "flux_unitid": "1",
+            "filterid": "112",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          }
+        }
+      },
+      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research). [SHADOW SAMPLE ONLY \u2014 already published as SN 2026adhp]",
+      "_feed_meta": {
+        "submission_mode": "SHADOW_SAMPLE_ALREADY_NAMED",
+        "tns_status_at_export": "ALREADY_NAMED",
+        "existing_tns_name": "SN 2026adhp",
+        "first_seen_utc": "2026-12-20T04:11:38+00:00",
+        "alerce_url": "https://alerce.online/object/ZTF26abydudp",
+        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26abydudp/"
+      }
+    },
+    "6": {
       "ra": {
         "value": 5.462404,
         "error": 0.5,
@@ -317,7 +559,7 @@
         "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26abrlroj/"
       }
     },
-    "5": {
+    "7": {
       "ra": {
         "value": 146.008007,
         "error": 0.5,
@@ -429,7 +671,7 @@
         "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acjfrdu/"
       }
     },
-    "6": {
+    "8": {
       "ra": {
         "value": 27.051705,
         "error": 0.5,
@@ -541,7 +783,7 @@
         "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acjlyvn/"
       }
     },
-    "7": {
+    "9": {
       "ra": {
         "value": 177.876058,
         "error": 0.5,
@@ -660,248 +902,6 @@
         "first_seen_utc": "2026-12-20T10:20:40+00:00",
         "alerce_url": "https://alerce.online/object/ZTF26aclervq",
         "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26aclervq/"
-      }
-    },
-    "8": {
-      "ra": {
-        "value": 173.35902,
-        "error": 0.5,
-        "units": "arcsec"
-      },
-      "dec": {
-        "value": 7.481767,
-        "error": 0.5,
-        "units": "arcsec"
-      },
-      "reporting_groupid": "TBD_GROUP_ID",
-      "discovery_data_sourceid": "48",
-      "reporter": "Axiomorph Research (ASTRO-EST-1)",
-      "discovery_datetime": "2026-12-07 12:54:10",
-      "at_type": "1",
-      "internal_name": "ZTF26ackmnee",
-      "photometry": {
-        "photometry_group": {
-          "0": {
-            "obsdate": "2026-12-07 12:54:10",
-            "flux": 19.434,
-            "fluxerr": 0.159,
-            "flux_unitid": "1",
-            "filterid": "110",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "1": {
-            "obsdate": "2026-12-10 12:30:17",
-            "flux": 18.73,
-            "fluxerr": 0.102,
-            "flux_unitid": "1",
-            "filterid": "110",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "2": {
-            "obsdate": "2026-12-10 13:00:18",
-            "flux": 18.632,
-            "fluxerr": 0.091,
-            "flux_unitid": "1",
-            "filterid": "111",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "3": {
-            "obsdate": "2026-12-12 12:00:13",
-            "flux": 18.53,
-            "fluxerr": 0.077,
-            "flux_unitid": "1",
-            "filterid": "110",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "4": {
-            "obsdate": "2026-12-12 12:09:16",
-            "flux": 18.456,
-            "fluxerr": 0.085,
-            "flux_unitid": "1",
-            "filterid": "111",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "5": {
-            "obsdate": "2026-12-15 12:29:27",
-            "flux": 18.23,
-            "fluxerr": 0.079,
-            "flux_unitid": "1",
-            "filterid": "111",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "6": {
-            "obsdate": "2026-12-15 13:06:26",
-            "flux": 18.241,
-            "fluxerr": 0.063,
-            "flux_unitid": "1",
-            "filterid": "110",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "7": {
-            "obsdate": "2026-12-16 11:07:30",
-            "flux": 18.221,
-            "fluxerr": 0.071,
-            "flux_unitid": "1",
-            "filterid": "111",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "8": {
-            "obsdate": "2026-12-16 12:11:01",
-            "flux": 18.225,
-            "fluxerr": 0.089,
-            "flux_unitid": "1",
-            "filterid": "110",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "9": {
-            "obsdate": "2026-12-19 12:26:59",
-            "flux": 18.17,
-            "fluxerr": 0.062,
-            "flux_unitid": "1",
-            "filterid": "110",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          }
-        }
-      },
-      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research). [SHADOW SAMPLE ONLY \u2014 already published as AT 2026amvm]",
-      "_feed_meta": {
-        "submission_mode": "SHADOW_SAMPLE_ALREADY_NAMED",
-        "tns_status_at_export": "ALREADY_NAMED",
-        "existing_tns_name": "AT 2026amvm",
-        "first_seen_utc": "2026-12-20T10:20:40+00:00",
-        "alerce_url": "https://alerce.online/object/ZTF26ackmnee",
-        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26ackmnee/"
-      }
-    },
-    "9": {
-      "ra": {
-        "value": 77.924416,
-        "error": 0.5,
-        "units": "arcsec"
-      },
-      "dec": {
-        "value": -7.06399,
-        "error": 0.5,
-        "units": "arcsec"
-      },
-      "reporting_groupid": "TBD_GROUP_ID",
-      "discovery_data_sourceid": "48",
-      "reporter": "Axiomorph Research (ASTRO-EST-1)",
-      "discovery_datetime": "2026-12-07 06:08:32",
-      "at_type": "1",
-      "internal_name": "ZTF26ackghwc",
-      "photometry": {
-        "photometry_group": {
-          "0": {
-            "obsdate": "2026-12-07 06:08:32",
-            "flux": 19.679,
-            "fluxerr": 0.165,
-            "flux_unitid": "1",
-            "filterid": "111",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "1": {
-            "obsdate": "2026-12-14 04:26:25",
-            "flux": 18.296,
-            "fluxerr": 0.102,
-            "flux_unitid": "1",
-            "filterid": "110",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "2": {
-            "obsdate": "2026-12-15 04:28:11",
-            "flux": 18.192,
-            "fluxerr": 0.099,
-            "flux_unitid": "1",
-            "filterid": "111",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "3": {
-            "obsdate": "2026-12-15 05:03:58",
-            "flux": 18.292,
-            "fluxerr": 0.103,
-            "flux_unitid": "1",
-            "filterid": "110",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "4": {
-            "obsdate": "2026-12-16 06:03:10",
-            "flux": 18.287,
-            "fluxerr": 0.076,
-            "flux_unitid": "1",
-            "filterid": "110",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "5": {
-            "obsdate": "2026-12-17 05:37:43",
-            "flux": 18.164,
-            "fluxerr": 0.06,
-            "flux_unitid": "1",
-            "filterid": "111",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "6": {
-            "obsdate": "2026-12-17 06:35:31",
-            "flux": 18.208,
-            "fluxerr": 0.07,
-            "flux_unitid": "1",
-            "filterid": "110",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "7": {
-            "obsdate": "2026-12-18 06:30:14",
-            "flux": 18.194,
-            "fluxerr": 0.103,
-            "flux_unitid": "1",
-            "filterid": "110",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "8": {
-            "obsdate": "2026-12-19 06:03:44",
-            "flux": 18.177,
-            "fluxerr": 0.076,
-            "flux_unitid": "1",
-            "filterid": "111",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "9": {
-            "obsdate": "2026-12-19 06:34:48",
-            "flux": 18.227,
-            "fluxerr": 0.077,
-            "flux_unitid": "1",
-            "filterid": "110",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          }
-        }
-      },
-      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research). [SHADOW SAMPLE ONLY \u2014 already published as SN 2026amkm]",
-      "_feed_meta": {
-        "submission_mode": "SHADOW_SAMPLE_ALREADY_NAMED",
-        "tns_status_at_export": "ALREADY_NAMED",
-        "existing_tns_name": "SN 2026amkm",
-        "first_seen_utc": "2026-12-20T10:20:40+00:00",
-        "alerce_url": "https://alerce.online/object/ZTF26ackghwc",
-        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26ackghwc/"
       }
     }
   }
