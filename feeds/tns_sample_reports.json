@@ -172,54 +172,103 @@
     },
     "2": {
       "ra": {
-        "value": 42.547637,
+        "value": 223.096665,
         "error": 0.5,
         "units": "arcsec"
       },
       "dec": {
-        "value": -0.998935,
+        "value": 17.123307,
         "error": 0.5,
         "units": "arcsec"
       },
       "reporting_groupid": "TBD_GROUP_ID",
       "discovery_data_sourceid": "48",
       "reporter": "Axiomorph Research (ASTRO-EST-1)",
-      "discovery_datetime": "2026-12-21 03:24:19",
+      "discovery_datetime": "2026-12-19 13:27:19",
       "at_type": "1",
-      "internal_name": "ZTF26acolpld",
+      "internal_name": "ZTF26acnwhrb",
       "photometry": {
         "photometry_group": {
           "0": {
-            "obsdate": "2026-12-21 03:24:19",
-            "flux": 18.505,
-            "fluxerr": 0.075,
+            "obsdate": "2026-12-19 13:27:19",
+            "flux": 17.448,
+            "fluxerr": 0.047,
             "flux_unitid": "1",
             "filterid": "111",
             "instrumentid": "196",
             "comments": "ZTF alert photometry"
           },
           "1": {
-            "obsdate": "2026-12-21 04:05:08",
-            "flux": 18.536,
-            "fluxerr": 0.127,
+            "obsdate": "2026-12-20 13:27:38",
+            "flux": 17.46,
+            "fluxerr": 0.046,
             "flux_unitid": "1",
-            "filterid": "110",
+            "filterid": "111",
             "instrumentid": "196",
             "comments": "ZTF alert photometry"
           }
         }
       },
-      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research). [SHADOW SAMPLE ONLY \u2014 already published as AT 2026aowe]",
+      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research). [SHADOW SAMPLE ONLY \u2014 already published as SN 2026aniq]",
       "_feed_meta": {
         "submission_mode": "SHADOW_SAMPLE_ALREADY_NAMED",
         "tns_status_at_export": "ALREADY_NAMED",
-        "existing_tns_name": "AT 2026aowe",
-        "first_seen_utc": "2026-12-21T04:54:13+00:00",
-        "alerce_url": "https://alerce.online/object/ZTF26acolpld",
-        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acolpld/"
+        "existing_tns_name": "SN 2026aniq",
+        "first_seen_utc": "2026-12-20T21:22:10+00:00",
+        "alerce_url": "https://alerce.online/object/ZTF26acnwhrb",
+        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acnwhrb/"
       }
     },
     "3": {
+      "ra": {
+        "value": 210.068912,
+        "error": 0.5,
+        "units": "arcsec"
+      },
+      "dec": {
+        "value": 10.600743,
+        "error": 0.5,
+        "units": "arcsec"
+      },
+      "reporting_groupid": "TBD_GROUP_ID",
+      "discovery_data_sourceid": "48",
+      "reporter": "Axiomorph Research (ASTRO-EST-1)",
+      "discovery_datetime": "2026-12-19 13:24:21",
+      "at_type": "1",
+      "internal_name": "ZTF26acnwfkr",
+      "photometry": {
+        "photometry_group": {
+          "0": {
+            "obsdate": "2026-12-19 13:24:21",
+            "flux": 19.513,
+            "fluxerr": 0.132,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "1": {
+            "obsdate": "2026-12-20 13:24:38",
+            "flux": 19.362,
+            "fluxerr": 0.128,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          }
+        }
+      },
+      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research). [SHADOW SAMPLE ONLY \u2014 already published as AT 2026aoos]",
+      "_feed_meta": {
+        "submission_mode": "SHADOW_SAMPLE_ALREADY_NAMED",
+        "tns_status_at_export": "ALREADY_NAMED",
+        "existing_tns_name": "AT 2026aoos",
+        "first_seen_utc": "2026-12-20T21:22:10+00:00",
+        "alerce_url": "https://alerce.online/object/ZTF26acnwfkr",
+        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acnwfkr/"
+      }
+    },
+    "4": {
       "ra": {
         "value": 217.602051,
         "error": 0.5,
@@ -268,102 +317,53 @@
         "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acnwjol/"
       }
     },
-    "4": {
-      "ra": {
-        "value": 223.096665,
-        "error": 0.5,
-        "units": "arcsec"
-      },
-      "dec": {
-        "value": 17.123307,
-        "error": 0.5,
-        "units": "arcsec"
-      },
-      "reporting_groupid": "TBD_GROUP_ID",
-      "discovery_data_sourceid": "48",
-      "reporter": "Axiomorph Research (ASTRO-EST-1)",
-      "discovery_datetime": "2026-12-19 13:27:19",
-      "at_type": "1",
-      "internal_name": "ZTF26acnwhrb",
-      "photometry": {
-        "photometry_group": {
-          "0": {
-            "obsdate": "2026-12-19 13:27:19",
-            "flux": 17.448,
-            "fluxerr": 0.047,
-            "flux_unitid": "1",
-            "filterid": "111",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          },
-          "1": {
-            "obsdate": "2026-12-20 13:27:38",
-            "flux": 17.46,
-            "fluxerr": 0.046,
-            "flux_unitid": "1",
-            "filterid": "111",
-            "instrumentid": "196",
-            "comments": "ZTF alert photometry"
-          }
-        }
-      },
-      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research). [SHADOW SAMPLE ONLY \u2014 already published as SN 2026aniq]",
-      "_feed_meta": {
-        "submission_mode": "SHADOW_SAMPLE_ALREADY_NAMED",
-        "tns_status_at_export": "ALREADY_NAMED",
-        "existing_tns_name": "SN 2026aniq",
-        "first_seen_utc": "2026-12-20T21:22:10+00:00",
-        "alerce_url": "https://alerce.online/object/ZTF26acnwhrb",
-        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acnwhrb/"
-      }
-    },
     "5": {
       "ra": {
-        "value": 210.068912,
+        "value": 42.547637,
         "error": 0.5,
         "units": "arcsec"
       },
       "dec": {
-        "value": 10.600743,
+        "value": -0.998935,
         "error": 0.5,
         "units": "arcsec"
       },
       "reporting_groupid": "TBD_GROUP_ID",
       "discovery_data_sourceid": "48",
       "reporter": "Axiomorph Research (ASTRO-EST-1)",
-      "discovery_datetime": "2026-12-19 13:24:21",
+      "discovery_datetime": "2026-12-21 03:24:19",
       "at_type": "1",
-      "internal_name": "ZTF26acnwfkr",
+      "internal_name": "ZTF26acolpld",
       "photometry": {
         "photometry_group": {
           "0": {
-            "obsdate": "2026-12-19 13:24:21",
-            "flux": 19.513,
-            "fluxerr": 0.132,
+            "obsdate": "2026-12-21 03:24:19",
+            "flux": 18.505,
+            "fluxerr": 0.075,
             "flux_unitid": "1",
             "filterid": "111",
             "instrumentid": "196",
             "comments": "ZTF alert photometry"
           },
           "1": {
-            "obsdate": "2026-12-20 13:24:38",
-            "flux": 19.362,
-            "fluxerr": 0.128,
+            "obsdate": "2026-12-21 04:05:08",
+            "flux": 18.536,
+            "fluxerr": 0.127,
             "flux_unitid": "1",
-            "filterid": "111",
+            "filterid": "110",
             "instrumentid": "196",
             "comments": "ZTF alert photometry"
           }
         }
       },
-      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research). [SHADOW SAMPLE ONLY \u2014 already published as AT 2026aoos]",
+      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research). [SHADOW SAMPLE ONLY \u2014 already published as AT 2026aowe]",
       "_feed_meta": {
         "submission_mode": "SHADOW_SAMPLE_ALREADY_NAMED",
         "tns_status_at_export": "ALREADY_NAMED",
-        "existing_tns_name": "AT 2026aoos",
-        "first_seen_utc": "2026-12-20T21:22:10+00:00",
-        "alerce_url": "https://alerce.online/object/ZTF26acnwfkr",
-        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acnwfkr/"
+        "existing_tns_name": "AT 2026aowe",
+        "first_seen_utc": "2026-12-21T04:54:13+00:00",
+        "alerce_url": "https://alerce.online/object/ZTF26acolpld",
+        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acolpld/"
       }
     },
     "6": {
