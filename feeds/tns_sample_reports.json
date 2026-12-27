@@ -51,12 +51,12 @@
     },
     "1": {
       "ra": {
-        "value": 197.425886,
+        "value": 197.425896,
         "error": 0.5,
         "units": "arcsec"
       },
       "dec": {
-        "value": -13.482214,
+        "value": -13.482158,
         "error": 0.5,
         "units": "arcsec"
       },
