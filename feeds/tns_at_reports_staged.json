@@ -48,6 +48,127 @@
         "alerce_url": "https://alerce.online/object/ZTF26acordlq",
         "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acordlq/"
       }
+    },
+    "1": {
+      "ra": {
+        "value": 78.305184,
+        "error": 0.5,
+        "units": "arcsec"
+      },
+      "dec": {
+        "value": -2.999614,
+        "error": 0.5,
+        "units": "arcsec"
+      },
+      "reporting_groupid": "TBD_GROUP_ID",
+      "discovery_data_sourceid": "48",
+      "reporter": "Axiomorph Research (ASTRO-EST-1)",
+      "discovery_datetime": "2026-10-27 11:02:09",
+      "at_type": "1",
+      "internal_name": "ZTF26aacxszl",
+      "photometry": {
+        "photometry_group": {
+          "0": {
+            "obsdate": "2026-10-27 11:02:09",
+            "flux": 17.494,
+            "fluxerr": 0.06,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "1": {
+            "obsdate": "2026-10-28 09:33:19",
+            "flux": 17.772,
+            "fluxerr": 0.089,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "2": {
+            "obsdate": "2026-11-02 10:05:05",
+            "flux": 18.434,
+            "fluxerr": 0.079,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "3": {
+            "obsdate": "2026-11-03 08:25:53",
+            "flux": 16.598,
+            "fluxerr": 0.055,
+            "flux_unitid": "1",
+            "filterid": "112",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "4": {
+            "obsdate": "2026-11-03 10:37:33",
+            "flux": 17.835,
+            "fluxerr": 0.061,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "5": {
+            "obsdate": "2026-11-04 10:34:15",
+            "flux": 19.042,
+            "fluxerr": 0.105,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "6": {
+            "obsdate": "2026-11-05 09:33:57",
+            "flux": 17.734,
+            "fluxerr": 0.054,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "7": {
+            "obsdate": "2026-11-05 11:39:38",
+            "flux": 16.433,
+            "fluxerr": 0.037,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "8": {
+            "obsdate": "2026-11-06 09:54:33",
+            "flux": 19.116,
+            "fluxerr": 0.117,
+            "flux_unitid": "1",
+            "filterid": "110",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          },
+          "9": {
+            "obsdate": "2026-11-06 10:02:54",
+            "flux": 17.667,
+            "fluxerr": 0.05,
+            "flux_unitid": "1",
+            "filterid": "111",
+            "instrumentid": "196",
+            "comments": "ZTF alert photometry"
+          }
+        }
+      },
+      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research).",
+      "_feed_meta": {
+        "submission_mode": "ACTIONABLE_UNREPORTED",
+        "tns_status_at_export": "UNREPORTED",
+        "existing_tns_name": null,
+        "first_seen_utc": "2026-12-28T10:18:15+00:00",
+        "alerce_url": "https://alerce.online/object/ZTF26aacxszl",
+        "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26aacxszl/"
+      }
     }
   }
 }
