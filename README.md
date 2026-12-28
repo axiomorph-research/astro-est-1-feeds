@@ -8,7 +8,7 @@
 > **Disclosure & Verification Policy:** This repository publishes strictly black-box operational outputs, timestamped verification ledgers, and IAU TNS-formatted JSON payloads derived from public ZTF alert streams (no proprietary models, thresholds, or source code). Every sky coordinate, MJD, magnitude, and TNS cross-match is measured directly from public alert photometry.
 
 ## Live Feed Summary
-- **Last Updated (UTC):** `2026-12-28T13:37:18+00:00` (`MJD 61402.568`)
+- **Last Updated (UTC):** `2026-12-28T13:39:33+00:00` (`MJD 61402.569`)
 - **Actionable Unreported Candidates (`TNS = NONE`):** **`1`**
 - **Tracked Ledger Summary:** `spotted_before_tns=2` | `already_named_reference=28`
 - **Shadow TNS Audit Summary:** `confirm=28` | `watch_early=3` | `flag_noise=36`
@@ -20,7 +20,6 @@
 |---|---|---|---|---|
 | [**`ZTF26acmsido`**](https://alerce.online/object/ZTF26acmsido) | [**`AT 2026anyx`**](https://www.wis-tns.org/object/2026anyx) | `2026-12-17T18:09:14Z` ([`b8205b4`](https://github.com/axiomorph-research/astro-est-1-feeds/commit/b8205b4)) | `209.28387, +16.21759` | Assigned AT 2026anyx (ZTF) |
 | [**`ZTF26acnwjol`**](https://alerce.online/object/ZTF26acnwjol) | [**`AT 2026aoxp`**](https://www.wis-tns.org/object/2026aoxp) | `2026-12-20T21:23:17Z` ([`35d6d73`](https://github.com/axiomorph-research/astro-est-1-feeds/commit/35d6d73)) | `217.60205, +0.324` | Assigned AT 2026aoxp (ZTF) |
-| [**`ZTF26acordlq`**](https://alerce.online/object/ZTF26acordlq) | *Pending (`UNREPORTED`)* | `2026-12-27T04:29:03Z` ([`173a140`](https://github.com/axiomorph-research/astro-est-1-feeds/commit/173a140)) | `36.85767, +11.42435` | ATLAS 5.19σ stacked o-band, 0/430 1-yr baseline |
 
 ## Machine-Readable Feed Artifacts (`feeds/`)
 
