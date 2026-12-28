@@ -11,9 +11,9 @@
         "error": 0.5,
         "units": "arcsec"
       },
-      "reporting_groupid": "TBD_GROUP_ID",
+      "reporting_groupid": "230",
       "discovery_data_sourceid": "48",
-      "reporter": "Axiomorph Research (ASTRO-EST-1)",
+      "reporter": "D. Melcher (Axiomorph Research)",
       "discovery_datetime": "2026-12-27 02:38:22",
       "at_type": "1",
       "internal_name": "ZTF26acordlq",
