@@ -1,0 +1,4 @@
+oid,status,tns_name,tns_type,tns_reporter,ra_deg,dec_deg,first_public_log_utc,github_commit_sha,github_commit_url,atlas_verdict,atlas_stacked_snr,confirmation_summary
+ZTF26acmsido,CONFIRMED_PRE_TNS,AT 2026anyx,AT (Unclassified),ZTF,209.28387,16.21759,2026-12-17T18:09:14Z,b8205b4,https://github.com/axiomorph-research/astro-est-1-feeds/commit/b8205b4,,,Assigned AT 2026anyx (ZTF)
+ZTF26acnwjol,CONFIRMED_PRE_TNS,AT 2026aoxp,AT (Unclassified),ZTF,217.60205,0.324,2026-12-20T21:23:17Z,35d6d73,https://github.com/axiomorph-research/astro-est-1-feeds/commit/35d6d73,,,Assigned AT 2026aoxp (ZTF)
+ZTF26acordlq,UNREPORTED_2TELESCOPE_CONFIRMED,,,,36.85767,11.42435,2026-12-27T04:29:03Z,173a140,https://github.com/axiomorph-research/astro-est-1-feeds/commit/173a140,CONFIRMED_2TELESCOPE,5.19,"ATLAS 5.19σ stacked o-band, 0/430 1-yr baseline"
