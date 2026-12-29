@@ -43,11 +43,11 @@
           }
         }
       },
-      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research). [SHADOW SAMPLE ONLY \u2014 already published as AT 2026asnd]",
+      "remarks": "Automated optical transient photometry report from ASTRO-EST-1 (Axiomorph Research).",
       "_feed_meta": {
-        "submission_mode": "SHADOW_SAMPLE_ALREADY_NAMED",
-        "tns_status_at_export": "ALREADY_NAMED",
-        "existing_tns_name": "AT 2026asnd",
+        "submission_mode": "ACTIONABLE_UNREPORTED",
+        "tns_status_at_export": "UNREPORTED",
+        "existing_tns_name": null,
         "first_seen_utc": "2026-12-27T04:28:31+00:00",
         "alerce_url": "https://alerce.online/object/ZTF26acordlq",
         "lasair_url": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acordlq/"
